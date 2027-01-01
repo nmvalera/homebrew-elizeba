@@ -4,10 +4,10 @@ This Homebrew tap distributes the Elizeba desktop CLI for Apple Silicon and Inte
 
 ## Install
 
-The install command becomes available with the first [release](https://github.com/nmvalera/homebrew-elizeba/releases).
+The install command becomes available with the first [release](https://github.com/elizebaai/homebrew-elizeba/releases).
 
 ```sh
-brew install --cask nmvalera/elizeba/elizeba
+brew install --cask elizebaai/elizeba/elizeba
 elizeba --version
 elizeba
 ```
@@ -17,7 +17,7 @@ The interactive menu shows setup instructions. Use the trusted platform origin a
 ## Upgrade or remove
 
 ```sh
-brew upgrade --cask nmvalera/elizeba/elizeba
+brew upgrade --cask elizebaai/elizeba/elizeba
 ```
 
 To remove the desktop session and then uninstall the CLI, run these commands.
